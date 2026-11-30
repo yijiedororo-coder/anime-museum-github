@@ -1,0 +1,64 @@
+{
+  "checkedAt": "2026-11-30T15:09:41+09:00",
+  "newProducts": 22,
+  "changedProducts": 10,
+  "newProductIds": [
+    "zuta-round1-v2-4693933f2158",
+    "zuta-round1-v2-05d732057d1e",
+    "zuta-round1-v2-83f6d7b03837",
+    "zuta-round1-v2-432b7fe9ac01",
+    "zuta-round1-v2-9e03c59e2878",
+    "zuta-round1-v2-71ef8f85374c",
+    "zuta-round1-v2-eae1b95b4464",
+    "zuta-round1-v2-9aeed555bb3c",
+    "zuta-round1-v2-f6c8a0dd4c5f",
+    "zuta-round1-v2-f103731a07b8",
+    "zuta-round1-v2-238b48456ee8",
+    "zuta-round1-v2-9e25197a18ca",
+    "zuta-round1-v2-1861413639f9",
+    "zuta-round1-v2-a889aa25f114",
+    "zuta-round1-v2-31884ad8abda",
+    "zuta-round1-v2-de04db1e590e",
+    "zuta-round1-v2-1930537b8205",
+    "zuta-round1-v2-a3dc0efc7140",
+    "zuta-round1-v2-444c38043a74",
+    "zuta-round1-v2-60cf484d62dd",
+    "zuta-amaya-single-2",
+    "zuta-amaya-single-3"
+  ],
+  "changedProductIds": [
+    "zuta-sponsor-neogds-1110678",
+    "zuta-sponsor-neogds-1110679",
+    "zuta-sponsor-neogds-1110680",
+    "gakumas-10",
+    "gakumas-11",
+    "gakumas-12",
+    "gakumas-13",
+    "gakumas-14",
+    "gakumas-15",
+    "zuta-plush-2ac7b92ea577"
+  ],
+  "newArticles": [
+    "https://zutapoke.com/29773/"
+  ],
+  "changedArticles": [
+    "https://zutapoke.com/29382/",
+    "https://zutapoke.com/27492/",
+    "https://zutapoke.com/12464/"
+  ],
+  "newEvents": 1,
+  "changedEvents": 1,
+  "sourceErrors": [],
+  "sources": [
+    "https://event.amnibus.com/gkmas-round1-vol2/",
+    "https://www.round1.co.jp/collaboration/gakuenidolmaster/index.html",
+    "https://idolmaster-official.jp/news/01_20408",
+    "https://zutapoke.com/29382/",
+    "https://zutapoke.com/27492/",
+    "https://zutapoke.com/29773/"
+  ],
+  "limitations": [
+    "ROUND1 按官方商品系列建档，随机款与盒价并列。在线抓娃娃入口为平台链接。",
+    "推荐卡摘要、既有相同日期、手办栏目重排及促销横幅未计为新增商品。"
+  ]
+}
