@@ -1,0 +1,28 @@
+{
+  "checkedAt": "2026-12-01T09:01:52+09:00",
+  "newProducts": 8,
+  "changedProducts": 0,
+  "newProductIds": [
+    "zuta-chikusei-24-acstand",
+    "zuta-chikusei-24-key",
+    "zuta-chikusei-24-badges",
+    "zuta-chikusei-24-paper",
+    "zuta-chikusei-24-shirt",
+    "zuta-chikusei-25-china",
+    "zuta-chikusei-25-goods",
+    "zuta-chikusei-25-shirt"
+  ],
+  "newArticles": [
+    "https://zutapoke.com/14580/"
+  ],
+  "newEvents": 0,
+  "sourceErrors": [],
+  "sources": [
+    "https://zutapoke.com/14580/",
+    "https://www.city.chikusei.lg.jp/kankou/kankou-news/page011575.html",
+    "https://www.city.chikusei.lg.jp/kankou/kankou-news/page012786.html",
+    "https://www.furusato-tax.jp/product/detail/08227/6879726",
+    "https://item.rakuten.co.jp/f082279-chikusei/zz061ci/"
+  ],
+  "notes": "补录2024、2025两届历史联动。17篇文章仅移除促销横幅，来源两张CSV无变化。"
+}
