@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-02T09:02:54+09:00",
+  "newProducts": 0,
+  "changedProducts": 3,
+  "changedProductIds": [
+    "zuta-plush-3313093145f1",
+    "zuta-mugyumi-vol2-preview-202611",
+    "zuta-mugyumi-vol3-preview-202611"
+  ],
+  "newArticles": 0,
+  "changedArticles": [
+    "https://zutapoke.com/13353/",
+    "https://zutapoke.com/14433/"
+  ],
+  "newEvents": 0,
+  "newChannelLinks": 12,
+  "newProductImages": [
+    "https://zutapoke.com/wp-content/uploads/2026/11/image-138-768x625.png",
+    "https://zutapoke.com/wp-content/uploads/2026/11/image-214-768x625.png"
+  ],
+  "sourceErrors": [],
+  "notes": "12个入口均为按角色检索。其他差异为旧文移除促销横幅。"
+}

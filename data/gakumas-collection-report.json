@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-01",
+  "checkedAt": "2026-12-02",
   "databaseRows": 5271,
   "databaseProducts": 5183,
   "mergedDuplicateRows": 88,
@@ -42,11 +42,12 @@
   "failures": [],
   "imagePolicy": "新增数据库图片引用来源公开图片地址，旧19条仍为本地图片。",
   "latestUpdate": {
-    "checkedAt": "2026-12-01",
-    "newProducts": 8,
-    "changedProducts": 0,
-    "newArticles": 1,
-    "changedArticles": 0,
+    "checkedAt": "2026-12-02",
+    "newProducts": 0,
+    "changedProducts": 3,
+    "newChannelLinks": 12,
+    "newArticles": 0,
+    "changedArticles": 2,
     "newEvents": 0
   }
 }
