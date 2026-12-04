@@ -1,19 +1,19 @@
 {
-  "checkedAt": "2026-12-02",
+  "checkedAt": "2026-12-04",
   "databaseRows": 5271,
   "databaseProducts": 5183,
   "mergedDuplicateRows": 88,
   "archivePages": 16,
-  "articlesRead": 306,
+  "articlesRead": 308,
   "plushSupplement": 69,
-  "products": 5643,
+  "products": 5644,
   "categories": {
     "立牌": 1123,
     "徽章": 958,
     "挂件": 636,
     "文具": 4,
     "娃娃 / 毛绒": 322,
-    "手办": 123,
+    "手办": 124,
     "音乐": 54,
     "卡片 / 文具": 1045,
     "生活 / 应援": 305,
@@ -42,12 +42,12 @@
   "failures": [],
   "imagePolicy": "新增数据库图片引用来源公开图片地址，旧19条仍为本地图片。",
   "latestUpdate": {
-    "checkedAt": "2026-12-02",
-    "newProducts": 0,
-    "changedProducts": 3,
-    "newChannelLinks": 12,
-    "newArticles": 0,
-    "changedArticles": 2,
+    "checkedAt": "2026-12-04",
+    "newProducts": 1,
+    "changedProducts": 9,
+    "newChannelLinks": 38,
+    "newArticles": 2,
+    "changedArticles": 1,
     "newEvents": 0
   }
 }

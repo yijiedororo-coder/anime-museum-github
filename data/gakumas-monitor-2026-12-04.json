@@ -1,0 +1,31 @@
+{
+  "newProducts": 1,
+  "changedProducts": 9,
+  "newChannelLinks": 38,
+  "newArticles": 2,
+  "changedArticles": [
+    "https://zutapoke.com/20859/"
+  ],
+  "newEvents": 0,
+  "checkedAt": "2026-12-04T09:04:39+09:00",
+  "newProductIds": [
+    "zuta-29901-begrazia-ume"
+  ],
+  "changedProductIds": [
+    "gk-1021-24",
+    "gk-1021-25",
+    "gk-1021-26",
+    "gk-1021-27",
+    "gk-1021-28",
+    "gk-1021-29",
+    "gk-1021-34",
+    "gk-1021-35",
+    "zuta-db-3368"
+  ],
+  "newArticleUrls": [
+    "https://zutapoke.com/29928/",
+    "https://zutapoke.com/29901/"
+  ],
+  "sourceErrors": [],
+  "notes": "商品与渠道 CSV 无差异。8组联动商品追加36个NeoWing商品页；Begrazia 新增2个商品页；FigUnity 更新来源报价。"
+}
